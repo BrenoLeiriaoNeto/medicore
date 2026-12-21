@@ -1,0 +1,29 @@
+<Solution>
+  <Folder Name="/Core/" />
+  <Folder Name="/Core/Application/">
+    <Project Path="Medicore.Application.Contracts/Medicore.Application.Contracts.csproj" />
+    <Project Path="Medicore.Application/Medicore.Application.csproj" />
+  </Folder>
+  <Folder Name="/Core/Domain/">
+    <Project Path="Medicore.Domain/Medicore.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Core/Shared/">
+    <Project Path="Medicore.Exceptions/Medicore.Exceptions.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Medicore.Infrastructure.DependencyInjection/Medicore.Infrastructure.DependencyInjection.csproj" />
+    <Project Path="Medicore.Infrastructure.Mailing/Medicore.Infrastructure.Mailing.csproj" />
+    <Project Path="Medicore.Infrastructure.Messaging/Medicore.Infrastructure.Messaging.csproj" />
+  </Folder>
+  <Folder Name="/Persistence/">
+    <Project Path="Medicore.Persistence.Command/Medicore.Persistence.Command.csproj" />
+    <Project Path="Medicore.Persistence.DataModels/Medicore.Persistence.DataModels.csproj" />
+    <Project Path="Medicore.Persistence.Query/Medicore.Persistence.Query.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Medicore.Api/Medicore.Api.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Medicore.Tests/Medicore.Tests.csproj" />
+  </Folder>
+</Solution>
