@@ -6,4 +6,9 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <PackageReference Include="FluentValidation" Version="12.2.0" />
+        <InternalsVisibleTo Include="Medicore.Infrastructure.DependencyInjection" />
+    </ItemGroup>
+
 </Project>
